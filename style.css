@@ -235,3 +235,4 @@ body{background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gr
 @keyframes pop{50%{transform:scale(1.04);box-shadow:0 0 28px #2fe39b99}}
 #f-state{text-align:center;min-height:1.6em}#f-state.ok{color:var(--pen)}#f-state.no{color:#ff6b7a}
 @media(max-width:600px){#cf{grid-template-columns:minmax(0,1fr)}}
+.proj:not(.dark) .btn.line{color:var(--ink);border-color:currentColor}.proj:not(.dark) .btn.line:hover{background:var(--ink);color:var(--card)}
