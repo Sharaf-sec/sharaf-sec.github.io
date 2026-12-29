@@ -107,7 +107,7 @@ S = {
 "f_email":("Your email","بريدك الإلكتروني","Ihre E-Mail"),
 "f_msg":("Your message","رسالتك","Ihre Nachricht"),
 "f_send":("Send message","أرسل الرسالة","Nachricht senden"),
-"f_note":("The form is delivered by FormSubmit. You can also email me directly:","تصل الرسالة عبر خدمة FormSubmit. ويمكنك أيضًا مراسلتي مباشرة:","Das Formular wird über FormSubmit zugestellt. Sie können mir auch direkt schreiben:"),
+"f_note":("The form is delivered by Web3Forms. You can also email me directly:","تصل الرسالة عبر خدمة Web3Forms. ويمكنك أيضًا مراسلتي مباشرة:","Das Formular wird über Web3Forms zugestellt. Sie können mir auch direkt schreiben:"),
 }
 JS = {
 "checks":(["Scheme is HTTPS","Port is allowed","Host is in scope","DNS aliases stay in scope","Address is not forbidden"],["البروتوكول HTTPS","المنفذ مسموح","الخادم داخل النطاق","أسماء DNS البديلة داخل النطاق","العنوان غير محظور"],["Protokoll ist HTTPS","Port ist erlaubt","Host ist im Scope","DNS-Aliase bleiben im Scope","Adresse ist nicht gesperrt"]),
