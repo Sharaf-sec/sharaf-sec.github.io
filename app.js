@@ -225,6 +225,21 @@ if (!calm.matches && root.lang !== "ar") {
   all("main h2,footer h2").forEach(h => seen.observe(h));
 }
 
+/* Contact form */
+const form = $("#cf");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const state = $("#f-state"), btn = form.querySelector("button");
+  state.className = "wide"; state.textContent = T.sending; btn.disabled = true;
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/" + $("#mail").textContent, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+    const j = await r.json();
+    if (!r.ok || String(j.success) !== "true") throw new Error();
+    form.reset(); state.textContent = T.sent; state.className = "wide ok";
+  } catch { state.textContent = T.failed; state.className = "wide no"; }
+  btn.disabled = false;
+});
+
 /* Contact */
 $("#copy").addEventListener("click", async e => {
   const b = e.currentTarget;

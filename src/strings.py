@@ -103,6 +103,11 @@ S = {
 "h_res":("Security Researcher on","باحث أمني على منصات","Security Researcher auf"),
 "res_p":("Hunting within each program's rules, and reporting responsibly.","أبحث عن الثغرات وفق قواعد كل برنامج، وأبلغ عنها بمسؤولية.","Ich suche nach den Regeln jedes Programms und melde verantwortungsvoll."),
 "res_r":("Security Researcher","باحث أمني","Security Researcher"),
+"f_name":("Your name","اسمك","Ihr Name"),
+"f_email":("Your email","بريدك الإلكتروني","Ihre E-Mail"),
+"f_msg":("Your message","رسالتك","Ihre Nachricht"),
+"f_send":("Send message","أرسل الرسالة","Nachricht senden"),
+"f_note":("The form is delivered by FormSubmit. You can also email me directly:","تصل الرسالة عبر خدمة FormSubmit. ويمكنك أيضًا مراسلتي مباشرة:","Das Formular wird über FormSubmit zugestellt. Sie können mir auch direkt schreiben:"),
 }
 JS = {
 "checks":(["Scheme is HTTPS","Port is allowed","Host is in scope","DNS aliases stay in scope","Address is not forbidden"],["البروتوكول HTTPS","المنفذ مسموح","الخادم داخل النطاق","أسماء DNS البديلة داخل النطاق","العنوان غير محظور"],["Protokoll ist HTTPS","Port ist erlaubt","Host ist im Scope","DNS-Aliase bleiben im Scope","Adresse ist nicht gesperrt"]),
@@ -117,5 +122,8 @@ JS = {
 "opened":("Ledger opened","فتح السجل","Protokoll geöffnet"),
 "nohash":("This browser cannot compute the hashes here.","لا يستطيع هذا المتصفح حساب البصمات هنا.","Dieser Browser kann die Hashes hier nicht berechnen."),
 "full":S["full"],"back":("Back to the lens","العودة إلى العدسة","Zurück zur Lupe"),
+"sending":("Sending…","جارٍ الإرسال…","Wird gesendet…"),
+"sent":("Sent. Thank you, I will get back to you.","تم الإرسال. شكرًا لك، سأرد عليك.","Gesendet. Danke, ich melde mich."),
+"failed":("It could not be sent. Please email me directly.","تعذر الإرسال. من فضلك راسلني على البريد مباشرة.","Senden fehlgeschlagen. Bitte schreiben Sie mir direkt."),
 "copy":S["copy"],"copied":("Copied","تم النسخ","Kopiert"),"selected":("Selected","تم التحديد","Markiert"),
 }
