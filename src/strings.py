@@ -122,6 +122,8 @@ JS = {
 "opened":("Ledger opened","فتح السجل","Protokoll geöffnet"),
 "nohash":("This browser cannot compute the hashes here.","لا يستطيع هذا المتصفح حساب البصمات هنا.","Dieser Browser kann die Hashes hier nicht berechnen."),
 "full":S["full"],"back":("Back to the lens","العودة إلى العدسة","Zurück zur Lupe"),
+"slow":("The mail service is taking a moment. Please keep this page open.","خدمة البريد تأخذ لحظات. من فضلك أبق الصفحة مفتوحة.","Der Maildienst braucht einen Moment. Bitte lassen Sie die Seite offen."),
+"done":("Sent","تم الإرسال","Gesendet"),
 "sending":("Sending…","جارٍ الإرسال…","Wird gesendet…"),
 "sent":("Sent. Thank you, I will get back to you.","تم الإرسال. شكرًا لك، سأرد عليك.","Gesendet. Danke, ich melde mich."),
 "failed":("It could not be sent. Please email me directly.","تعذر الإرسال. من فضلك راسلني على البريد مباشرة.","Senden fehlgeschlagen. Bitte schreiben Sie mir direkt."),

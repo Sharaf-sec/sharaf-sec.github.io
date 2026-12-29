@@ -227,17 +227,26 @@ if (!calm.matches && root.lang !== "ar") {
 
 /* Contact form */
 const form = $("#cf");
+/* open the connection while the visitor is still typing */
+form.addEventListener("focusin", () => {
+  const l = document.createElement("link");
+  l.rel = "preconnect"; l.href = "https://formsubmit.co"; l.crossOrigin = "anonymous";
+  document.head.append(l);
+}, { once: true });
 form.addEventListener("submit", async e => {
   e.preventDefault();
-  const state = $("#f-state"), btn = form.querySelector("button");
-  state.className = "wide"; state.textContent = T.sending; btn.disabled = true;
+  const state = $("#f-state"), btn = form.querySelector("button"), label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+  const show = (s, text) => { btn.dataset.s = s; btn.textContent = text; };
+  btn.disabled = true; show("busy", T.sending); state.className = "wide"; state.textContent = "";
+  const slow = setTimeout(() => { state.textContent = T.slow; }, 3500);
   try {
     const r = await fetch("https://formsubmit.co/ajax/" + $("#mail").textContent, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
     const j = await r.json();
     if (!r.ok || String(j.success) !== "true") throw new Error();
-    form.reset(); state.textContent = T.sent; state.className = "wide ok";
-  } catch { state.textContent = T.failed; state.className = "wide no"; }
-  btn.disabled = false;
+    form.reset(); show("done", "✓ " + T.done); state.textContent = T.sent; state.className = "wide ok";
+    setTimeout(() => { if (btn.dataset.s === "done") { show("", label); btn.disabled = false; } }, 3000);
+  } catch { show("", label); btn.disabled = false; state.textContent = T.failed; state.className = "wide no"; }
+  clearTimeout(slow);
 });
 
 /* Contact */
