@@ -1,0 +1,4 @@
+Contact: mailto:hamzzasharaf7@gmail.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, ar
+Canonical: https://sharaf-sec.github.io/.well-known/security.txt
