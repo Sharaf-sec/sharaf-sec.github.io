@@ -2,8 +2,8 @@
 GH="https://github.com/Sharaf-sec"; THM="https://tryhackme.com/p/MohamedSharaf7"
 def same(x): return (x,x,x)
 S = {
-"title":("Mohamed Sharaf | Web Application Penetration Testing","محمد شرف | اختبار اختراق تطبيقات الويب","Mohamed Sharaf | Penetrationstests für Webanwendungen"),
-"desc":("Mohamed Sharaf, information security and penetration testing engineer focused on web applications. Services, experience, credentials and projects.","محمد شرف، مهندس أمن معلومات واختبار اختراق متخصص في تطبيقات الويب. الخدمات والخبرة والشهادات والمشاريع.","Mohamed Sharaf, Spezialist für IT-Sicherheit und Penetrationstests von Webanwendungen. Leistungen, Erfahrung, Nachweise und Projekte."),
+"title":("Mohamed Sharaf (محمد شرف) | Cyber Security & Web Penetration Testing","محمد شرف (Mohamed Sharaf) | أمن المعلومات واختبار الاختراق","Mohamed Sharaf | Cyber Security & Web-Penetrationstests"),
+"desc":("Mohamed Sharaf (محمد شرف), information security and penetration testing engineer: web application security, bug bounty, projects and contact.","محمد شرف (Mohamed Sharaf)، مهندس أمن معلومات (سايبر سيكيورتي) واختبار اختراق تطبيقات الويب وBug Bounty. المشاريع والخبرة والتواصل.","Mohamed Sharaf, Ingenieur für IT-Sicherheit und Penetrationstests von Webanwendungen: Bug Bounty, Projekte und Kontakt."),
 "skip":("Skip to content","انتقل إلى المحتوى","Zum Inhalt springen"),
 "navl":("Main","القائمة الرئيسية","Hauptmenü"),
 "boot":("Checking scope","جارٍ التحقق من النطاق","Scope wird geprüft"),
